@@ -5,8 +5,8 @@ on:
     branches:
     - main
   schedule:
-    # run this every wednesday at 3 am UTC
-  - cron: 0 3 * * 3
+    # run this on the 2nd day of the month at 3 am UTC
+  - cron: 0 3 2 * *
   pull_request:
     paths:
     - .github/workflows/bleeding_edge.yml
