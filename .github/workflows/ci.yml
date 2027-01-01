@@ -22,7 +22,6 @@ jobs:
         os:
         - ubuntu-latest
         python-version:
-        - '3.10'
         - '3.11'
         - '3.12'
         - '3.13'
@@ -100,7 +99,7 @@ jobs:
         # to make sure we're not using unparseable syntax,
         # and also run on the most recent version possible to make sure
         # the code typechecks also there
-        - '3.10'
+        - '3.11'
         - '3.13'
 
     steps:
